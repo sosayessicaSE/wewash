@@ -39,7 +39,7 @@ export default function Footer() {
                 </svg>
               </a>
               <a 
-                href="https://instagram.com/wewashbr" 
+                href="https://instagram.com/wewash.latam" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-gray-300 hover:text-pink-400 transition-colors duration-300"
